@@ -1,0 +1,19 @@
+{
+  "name": "practice-csv-report",
+  "version": "0.2.0",
+  "description": "Turns a CSV file into a short report. A practice project of GitRanks.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "exports": "./src/index.ts",
+  "bin": { "csv-report": "./src/cli.ts" },
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
